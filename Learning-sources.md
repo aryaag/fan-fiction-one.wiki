@@ -10,6 +10,7 @@
 4. https://app.pluralsight.com/library/courses/building-angularjs-nodejs-apps-mean
 
 ### Tutorials
+1. [angular: official](https://angular.io/tutorial)
 
 ### Blog posts
 
