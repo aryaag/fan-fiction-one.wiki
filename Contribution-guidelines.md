@@ -4,7 +4,7 @@
 
   `a long commit message here #database/server/client` (starts with a small letter)
 
-* There are two main branches: `master` and `develop`. Pushing into these repositories is not permitted. Detailed branching model [link](https://nvie.com/posts/a-successful-git-branching-model/)
+* There are two main branches: `master` and `develop`. Pushing into these repositories is not permitted. The default branch is the *develop* branch and all new development branches should be created from it. Detailed branching model [link](https://nvie.com/posts/a-successful-git-branching-model/)
 
 * One must create a pull-request with at least one approver to merge into master/develop.
 
